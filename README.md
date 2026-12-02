@@ -16,10 +16,10 @@
 
 I've been shipping full stack software for over a decade. Today I work as a contractor at Global System, where I built PIX and banking integrations for **Brinks Pay** (.NET on AWS Lambda, BTG and Matera APIs) and led a full frontend refactor of our internal product, creating the patterns the team uses today. Before that I worked on billing SaaS at Relevo and freelanced for **Localiza** and **Unidas**.
 
-I'm also the founder of **Headscore**, a marketplace for CrossFit and HYROX competitions in Brazil, with PIX payment splitting and automated NFS-e.
+I'm also co-founder of **Headscore**, a platform for CrossFit and HYROX competitions in Brazil, where I lead the engineering: event platform, payments with PIX and split, a gym management product and AI agents for operations.
 
 - 🤝 Open to freelance and contract projects, feel free to reach out
-- 💳 Experience with payments: PIX, payment splitting, reconciliation, NFS-e
+- 💳 Experience with payments: PIX, payment splitting, reconciliation, refunds and chargebacks
 - 🤖 Using AI daily (Claude Code, Claude API, OpenAI) to ship faster without lowering the bar
 - 🌎 Portuguese (native) · English (advanced)
 
@@ -41,18 +41,29 @@ I'm also the founder of **Headscore**, a marketplace for CrossFit and HYROX comp
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
-### Featured project: Headscore
+### What I'm building at Headscore
 
-Marketplace for CrossFit and HYROX competition management in Brazil. Organizers create events and sell tickets, athletes register and pay with PIX, and the platform splits payments and issues invoices automatically.
+**🏆 Headscore — sports event platform**
+Multi-tenant platform where organizers run CrossFit and HYROX competitions: athlete registration, ticket sales, judge area, time caps, results and rankings.
+- **React + TypeScript + Tailwind** frontend, **Supabase** backend (PostgreSQL, Auth, Edge Functions in Deno)
+- Payments with **PIX and card via Asaas**, organizer subaccounts with **payment split**, refunds, chargebacks and reconciliation jobs
+- Tests with Vitest and Deno test, migration safety gates and CI checks before payment deploys
 
-- Multi-tenant architecture on **Supabase (PostgreSQL)** with a **React/TypeScript** frontend
-- **PIX** payments with split via Asaas
-- Automated **NFS-e** issuance for event organizers
+**🏋️ HeadBox — gym and CrossFit box management** *(in development)*
+Members, plans, class schedule, bookings and check-ins, with Wellhub/TotalPass check-in webhooks (idempotent).
+- API in **.NET 10 Minimal APIs** with xUnit tests and domain rules isolated from infrastructure
+- Web app in **React 19, TypeScript, Tailwind 4, TanStack Query**
+- Mobile app in **React Native (Expo)** with check-in, achievements and community features
+
+**🤖 Headscore Office — AI agents for operations**
+A pixel-art virtual office where each AI agent is a character: market intelligence, support, finance analysis and calendar.
+- **Claude Agent SDK** workers, **Supabase Realtime** for live events, PixiJS frontend
+- Monthly spend limits, scheduling, and agents that only draft — nothing is sent without human confirmation
 
 <!-- Add 2-3 screenshots here, e.g.:
 <p align="center">
   <img src="./assets/headscore-1.png" width="30%">
-  <img src="./assets/headscore-2.png" width="30%">
-  <img src="./assets/headscore-3.png" width="30%">
+  <img src="./assets/headbox-1.png" width="30%">
+  <img src="./assets/office-1.png" width="30%">
 </p>
 -->
