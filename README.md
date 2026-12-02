@@ -1,5 +1,5 @@
 <h1 align="center">Guilherme Uhlmann Barreto</h1>
-
+ 
 <p align="center">
   Senior Full Stack Engineer · <b>.NET/C# + React/TypeScript</b> · Guarapari, ES, Brazil (Remote)<br>
   Computer Engineering · 10+ years building web platforms, payment integrations and internal tools
