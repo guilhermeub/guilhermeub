@@ -18,7 +18,7 @@ I've been shipping full stack software for over a decade. Today I work as a cont
 
 I'm also the founder of **Headscore**, a marketplace for CrossFit and HYROX competitions in Brazil, with PIX payment splitting and automated NFS-e.
 
-- 🤝 Open to new opportunities: senior full stack / backend .NET, remote, contract or full-time
+- 🤝 Open to freelance and contract projects, feel free to reach out
 - 💳 Experience with payments: PIX, payment splitting, reconciliation, NFS-e
 - 🤖 Using AI daily (Claude Code, Claude API, OpenAI) to ship faster without lowering the bar
 - 🌎 Portuguese (native) · English (advanced)
